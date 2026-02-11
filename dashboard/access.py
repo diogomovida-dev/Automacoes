@@ -1,7 +1,7 @@
 USERS = {
     "diogo": {
-        "password": "admin",
-        "name": "Administrador",
+        "password": "123",
+        "name": "Diogo",
         "pages": [
             ("pages/user_diogo/home.py", "Home", "🏠"),
             ("pages/user_diogo/pag_01.py", "Pagina 1", "📖"),
