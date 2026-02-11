@@ -69,7 +69,7 @@ if not st.session_state.logged:
 
 # -------- CONFIG APP --------
 st.set_page_config(
-    page_title="Dashboard",
+    page_title="DESMOBILIZACÃO",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -90,16 +90,75 @@ for item in st.session_state.pages:
 
     pages.append(st.Page(path, title=title, icon=icon))
 
+
 if not pages:
     st.error("Nenhuma página válida encontrada para este usuário.")
     st.stop()
+
+st.markdown(
+    """
+    <style>
+/* ================= HEADER ================= */
+
+/* NUNCA mostrar o botão ⋮, nem durante loading */
+header[data-testid="stHeader"]
+button[data-testid="stBaseButton-headerNoPadding"],
+header[data-testid="stHeader"]
+button[aria-haspopup="menu"] {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+header[data-testid="stHeader"] {
+    background-color: #F26523 !important;
+    border-bottom: none;
+}
+
+/* Remove gradiente/transparência */
+header[data-testid="stHeader"]::before {
+    background: #F26523 !important;
+}
+
+/* Texto e ícones do header */
+header[data-testid="stHeader"] * {
+    color: white !important;
+    fill: white !important;
+}
+
+/* Remove APENAS o botão que abre menu (⋮) */
+header[data-testid="stHeader"] button[aria-haspopup="menu"] {
+    display: none !important;
+}
+
+
+/* ================= SIDEBAR ================= */
+
+/* Texto das páginas */
+[data-testid="stSidebar"] button span {
+    color: #F26523 !important;
+}
+
+/* Ícones (emoji / svg) */
+[data-testid="stSidebar"] button svg {
+    fill: #F26523 !important;
+}
+
+/* Página ativa */
+[data-testid="stSidebar"] button[aria-selected="true"] span {
+    font-weight: 700;
+}
+</style>
+
+    """,
+    unsafe_allow_html=True
+)
 
 pg = st.navigation(pages)
 pg.run()
 
 # -------- SIDEBAR --------
 # st.sidebar.divider()
-st.sidebar.write(f"👤 {st.session_state.user['name']}")
+st.sidebar.write(f"👤 :orange[{st.session_state.user['name']}]")
 
 if st.sidebar.button("Sair 🚪"):
     logout()
