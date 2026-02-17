@@ -166,7 +166,7 @@ header[data-testid="stHeader"] button[aria-haspopup="menu"] {
 )
 
 pg = st.navigation(pages)
-pg.run()
+pg  .run()
 
 # -------- SIDEBAR --------
 # st.sidebar.divider()
