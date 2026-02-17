@@ -1,6 +1,10 @@
 import openpyxl
 from urllib.parse import quote
 from time import sleep
+
+import pandas as pd
+import streamlit as st
+
 import os
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
@@ -9,11 +13,20 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.common.keys import Keys
-from dashboard.pages.user_diogo import *
 
 # --- 1. PROCESSAMENTO DOS DADOS ---
 numeros_enviados = set()
 mensagens_por_numero = {}
+
+arquivo = st.file_uploader(
+    "Envie sua planilha",
+    type=["xlsx", "xls"]
+)
+
+if arquivo is not None:
+    df = pd.read_excel(arquivo)
+    st.success("Arquivo carregado com sucesso!")
+    st.dataframe(df)
 
 # Adicione o data_only=True
 try:
