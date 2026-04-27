@@ -1,0 +1,510 @@
+552433547346,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+558121023321,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+5516992373038,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+5527988924138,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+5511963919839,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+5521991130294,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+5521964567460,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+5514982292807,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+556194151204,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+553136652752,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+5519992049022,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+551633847976,Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Stacktrace:
+0   chromedriver                        0x000000010b22e328 chromedriver + 6722344
+1   chromedriver                        0x000000010b225b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ac33ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ac07348 chromedriver + 271176
+4   chromedriver                        0x000000010acb8058 chromedriver + 995416
+5   chromedriver                        0x000000010acd1d68 chromedriver + 1101160
+6   chromedriver                        0x000000010ac7a9e1 chromedriver + 743905
+7   chromedriver                        0x000000010ac7b7e1 chromedriver + 747489
+8   chromedriver                        0x000000010b1e6be1 chromedriver + 6429665
+9   chromedriver                        0x000000010b1eaf8e chromedriver + 6446990
+10  chromedriver                        0x000000010b1c6369 chromedriver + 6296425
+11  chromedriver                        0x000000010b1eb9f8 chromedriver + 6449656
+12  chromedriver                        0x000000010b1b4a50 chromedriver + 6224464
+13  chromedriver                        0x000000010b211f88 chromedriver + 6606728
+14  chromedriver                        0x000000010b212142 chromedriver + 6607170
+15  chromedriver                        0x000000010b225791 chromedriver + 6686609
+16  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+552433547346,Message: 
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ead69d8 chromedriver + 801240
+4   chromedriver                        0x000000010ead6d21 chromedriver + 802081
+5   chromedriver                        0x000000010eb23224 chromedriver + 1114660
+6   chromedriver                        0x000000010eb20381 chromedriver + 1102721
+7   chromedriver                        0x000000010eac89e1 chromedriver + 743905
+8   chromedriver                        0x000000010eac97e1 chromedriver + 747489
+9   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+10  chromedriver                        0x000000010f038f8e chromedriver + 6446990
+11  chromedriver                        0x000000010f014369 chromedriver + 6296425
+12  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+13  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+14  chromedriver                        0x000000010f05ff88 chromedriver + 6606728
+15  chromedriver                        0x000000010f060142 chromedriver + 6607170
+16  chromedriver                        0x000000010f073791 chromedriver + 6686609
+17  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+558121023321,Message: 
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ead69d8 chromedriver + 801240
+4   chromedriver                        0x000000010ead6d21 chromedriver + 802081
+5   chromedriver                        0x000000010eb23224 chromedriver + 1114660
+6   chromedriver                        0x000000010eb20381 chromedriver + 1102721
+7   chromedriver                        0x000000010eac89e1 chromedriver + 743905
+8   chromedriver                        0x000000010eac97e1 chromedriver + 747489
+9   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+10  chromedriver                        0x000000010f038f8e chromedriver + 6446990
+11  chromedriver                        0x000000010f014369 chromedriver + 6296425
+12  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+13  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+14  chromedriver                        0x000000010f05ff88 chromedriver + 6606728
+15  chromedriver                        0x000000010f060142 chromedriver + 6607170
+16  chromedriver                        0x000000010f073791 chromedriver + 6686609
+17  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+553136652752,Message: 
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ead69d8 chromedriver + 801240
+4   chromedriver                        0x000000010ead6d21 chromedriver + 802081
+5   chromedriver                        0x000000010eb23224 chromedriver + 1114660
+6   chromedriver                        0x000000010eb20381 chromedriver + 1102721
+7   chromedriver                        0x000000010eac89e1 chromedriver + 743905
+8   chromedriver                        0x000000010eac97e1 chromedriver + 747489
+9   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+10  chromedriver                        0x000000010f038f8e chromedriver + 6446990
+11  chromedriver                        0x000000010f014369 chromedriver + 6296425
+12  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+13  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+14  chromedriver                        0x000000010f05ff88 chromedriver + 6606728
+15  chromedriver                        0x000000010f060142 chromedriver + 6607170
+16  chromedriver                        0x000000010f073791 chromedriver + 6686609
+17  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+553136174122,Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=144.0.7559.133); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81ec5 chromedriver + 454341
+3   chromedriver                        0x000000010ea67f0d chromedriver + 347917
+4   chromedriver                        0x000000010ea9113c chromedriver + 516412
+5   chromedriver                        0x000000010eb06270 chromedriver + 995952
+6   chromedriver                        0x000000010eb1fd68 chromedriver + 1101160
+7   chromedriver                        0x000000010eac89e1 chromedriver + 743905
+8   chromedriver                        0x000000010eac97e1 chromedriver + 747489
+9   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+10  chromedriver                        0x000000010f038f8e chromedriver + 6446990
+11  chromedriver                        0x000000010f014369 chromedriver + 6296425
+12  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+13  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+14  chromedriver                        0x000000010f05ff88 chromedriver + 6606728
+15  chromedriver                        0x000000010f060142 chromedriver + 6607170
+16  chromedriver                        0x000000010f073791 chromedriver + 6686609
+17  libsystem_pthread.dylib             0x00007ff806b19e05 _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff806b15857 thread_start + 15
+
+5566996379042,Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81cc0 chromedriver + 453824
+3   chromedriver                        0x000000010eac7b64 chromedriver + 740196
+4   chromedriver                        0x000000010eafd946 chromedriver + 960838
+5   chromedriver                        0x000000010eaf810f chromedriver + 938255
+6   chromedriver                        0x000000010eaf731c chromedriver + 934684
+7   chromedriver                        0x000000010ea47fef chromedriver + 217071
+8   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+9   chromedriver                        0x000000010f038f8e chromedriver + 6446990
+10  chromedriver                        0x000000010f014369 chromedriver + 6296425
+11  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+12  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+13  chromedriver                        0x000000010ea45a7e chromedriver + 207486
+14  dyld                                0x00007ff806774530 start + 3056
+
+5511939277370,Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81cc0 chromedriver + 453824
+3   chromedriver                        0x000000010eac7b64 chromedriver + 740196
+4   chromedriver                        0x000000010eafd946 chromedriver + 960838
+5   chromedriver                        0x000000010eaf810f chromedriver + 938255
+6   chromedriver                        0x000000010eaf731c chromedriver + 934684
+7   chromedriver                        0x000000010ea47fef chromedriver + 217071
+8   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+9   chromedriver                        0x000000010f038f8e chromedriver + 6446990
+10  chromedriver                        0x000000010f014369 chromedriver + 6296425
+11  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+12  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+13  chromedriver                        0x000000010ea45a7e chromedriver + 207486
+14  dyld                                0x00007ff806774530 start + 3056
+
+5554996993668,Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81cc0 chromedriver + 453824
+3   chromedriver                        0x000000010eac7b64 chromedriver + 740196
+4   chromedriver                        0x000000010eafd946 chromedriver + 960838
+5   chromedriver                        0x000000010eaf810f chromedriver + 938255
+6   chromedriver                        0x000000010eaf731c chromedriver + 934684
+7   chromedriver                        0x000000010ea47fef chromedriver + 217071
+8   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+9   chromedriver                        0x000000010f038f8e chromedriver + 6446990
+10  chromedriver                        0x000000010f014369 chromedriver + 6296425
+11  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+12  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+13  chromedriver                        0x000000010ea45a7e chromedriver + 207486
+14  dyld                                0x00007ff806774530 start + 3056
+
+5511996536448,Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81cc0 chromedriver + 453824
+3   chromedriver                        0x000000010eac7b64 chromedriver + 740196
+4   chromedriver                        0x000000010eafd946 chromedriver + 960838
+5   chromedriver                        0x000000010eaf810f chromedriver + 938255
+6   chromedriver                        0x000000010eaf731c chromedriver + 934684
+7   chromedriver                        0x000000010ea47fef chromedriver + 217071
+8   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+9   chromedriver                        0x000000010f038f8e chromedriver + 6446990
+10  chromedriver                        0x000000010f014369 chromedriver + 6296425
+11  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+12  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+13  chromedriver                        0x000000010ea45a7e chromedriver + 207486
+14  dyld                                0x00007ff806774530 start + 3056
+
+5513988336717,Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81cc0 chromedriver + 453824
+3   chromedriver                        0x000000010eac7b64 chromedriver + 740196
+4   chromedriver                        0x000000010eafd946 chromedriver + 960838
+5   chromedriver                        0x000000010eaf810f chromedriver + 938255
+6   chromedriver                        0x000000010eaf731c chromedriver + 934684
+7   chromedriver                        0x000000010ea47fef chromedriver + 217071
+8   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+9   chromedriver                        0x000000010f038f8e chromedriver + 6446990
+10  chromedriver                        0x000000010f014369 chromedriver + 6296425
+11  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+12  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+13  chromedriver                        0x000000010ea45a7e chromedriver + 207486
+14  dyld                                0x00007ff806774530 start + 3056
+
+554235324480,Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81cc0 chromedriver + 453824
+3   chromedriver                        0x000000010eac7b64 chromedriver + 740196
+4   chromedriver                        0x000000010eafd946 chromedriver + 960838
+5   chromedriver                        0x000000010eaf810f chromedriver + 938255
+6   chromedriver                        0x000000010eaf731c chromedriver + 934684
+7   chromedriver                        0x000000010ea47fef chromedriver + 217071
+8   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+9   chromedriver                        0x000000010f038f8e chromedriver + 6446990
+10  chromedriver                        0x000000010f014369 chromedriver + 6296425
+11  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+12  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+13  chromedriver                        0x000000010ea45a7e chromedriver + 207486
+14  dyld                                0x00007ff806774530 start + 3056
+
+5513997370672,Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81cc0 chromedriver + 453824
+3   chromedriver                        0x000000010eac7b64 chromedriver + 740196
+4   chromedriver                        0x000000010eafd946 chromedriver + 960838
+5   chromedriver                        0x000000010eaf810f chromedriver + 938255
+6   chromedriver                        0x000000010eaf731c chromedriver + 934684
+7   chromedriver                        0x000000010ea47fef chromedriver + 217071
+8   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+9   chromedriver                        0x000000010f038f8e chromedriver + 6446990
+10  chromedriver                        0x000000010f014369 chromedriver + 6296425
+11  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+12  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+13  chromedriver                        0x000000010ea45a7e chromedriver + 207486
+14  dyld                                0x00007ff806774530 start + 3056
+
+552121470952,Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x000000010f07c328 chromedriver + 6722344
+1   chromedriver                        0x000000010f073b8a chromedriver + 6687626
+2   chromedriver                        0x000000010ea81cc0 chromedriver + 453824
+3   chromedriver                        0x000000010eac7b64 chromedriver + 740196
+4   chromedriver                        0x000000010eafd946 chromedriver + 960838
+5   chromedriver                        0x000000010eaf810f chromedriver + 938255
+6   chromedriver                        0x000000010eaf731c chromedriver + 934684
+7   chromedriver                        0x000000010ea47fef chromedriver + 217071
+8   chromedriver                        0x000000010f034be1 chromedriver + 6429665
+9   chromedriver                        0x000000010f038f8e chromedriver + 6446990
+10  chromedriver                        0x000000010f014369 chromedriver + 6296425
+11  chromedriver                        0x000000010f0399f8 chromedriver + 6449656
+12  chromedriver                        0x000000010f002a50 chromedriver + 6224464
+13  chromedriver                        0x000000010ea45a7e chromedriver + 207486
+14  dyld                                0x00007ff806774530 start + 3056
+
