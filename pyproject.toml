@@ -1,15 +1,23 @@
 [project]
-name = "autmacoes-movida"
+name = "dashboard"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "diogomovida-dev",email = "movidadiogo@gmail.com"}
+    {name = "Diogo Nogueira",email = "you@example.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 dependencies = [
+    "streamlit (>=1.53.0,<2.0.0)",
+    "watchdog (>=6.0.0,<7.0.0)",
+    "selenium (>=4.40.0,<5.0.0)",
+    "webdriver-manager (>=4.0.2,<5.0.0)",
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)"
 ]
 
+[tool.poetry]
+packages = [{include = "dashboard", from = "src"}]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
